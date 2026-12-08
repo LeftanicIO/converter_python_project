@@ -16,7 +16,7 @@ from tkinter import ttk
 
 DIGITS = "0123456789ABCDEF"
 
-# Menu key -> (system name, base) ;
+# Menu key -> (system name , base ) 
 SYSTEMS = {
     "1": ("Binary", 2),
     "2": ("Decimal", 10),
